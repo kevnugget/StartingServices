@@ -11,6 +11,11 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.StartingServices">
+        <service
+            android:name=".CountdownService"
+            android:enabled="true"
+            android:exported="true"></service>
+
         <activity
             android:name=".Countdown"
             android:exported="false" />
